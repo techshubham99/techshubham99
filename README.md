@@ -35,7 +35,7 @@ class ShubhamSahu:
         self.name        = "Shubham Sahu"
         self.degree      = "B.Tech — Artificial Intelligence & Machine Learning"
         self.location    = "India 🇮🇳"
-        self.languages   = ["Python", "C", "C++", "JavaScript", "SQL", "HTML", "CSS"]
+        self.languages   = ["Python", "java", "JavaScript", "SQL", "HTML", "CSS"]
         self.focus       = ["Machine Learning", "Data Analytics", "DSA", "AI Projects"]
         self.frameworks  = ["React.js", "Pandas", "NumPy", "Scikit-Learn"]
         self.hackathons  = ["Smart India Hackathon (SIH)", "Multiple College Hackathons"]
